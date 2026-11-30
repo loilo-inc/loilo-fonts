@@ -1,0 +1,19 @@
+# ロイロの学習用フォント
+
+授業のプリントやスライドで使えるフォントを配布しています。
+
+## ロイロ学習体
+
+日本語・アルファベット・数字を一緒に組むための書体です。標準（Regular）と太字（Bold）が使えます。
+
+**[ロイロ学習体 0.1.0 をダウンロード（ZIP）](https://github.com/loilo-inc/loilo-fonts/raw/refs/heads/main/fonts/gakushutai/0.1.0/LoiLoGakushutai-0.1.0.zip)**　[書体見本（PDF）](fonts/gakushutai/0.1.0/LoiLoGakushutai-0.1.0-Specimen.pdf)　[リリースページ](https://github.com/loilo-inc/loilo-fonts/releases/tag/gakushutai-v0.1.0)
+
+### インストール
+
+1. ZIPを展開し、中にある2つのTTFファイルを選びます。
+2. Windowsでは右クリックして「インストール」を選びます。Macではファイルをダブルクリックし、Font Bookで「インストール」を選びます。
+3. Wordなどのアプリを開き直し、フォント一覧で「ロイロ学習体」を選びます。英語での表示名は「LoiLo Gakushutai」です。
+
+### ライセンス
+
+ロイロ学習体は、大橋和楷書体とKlee Oneをもとに制作した派生書体です。SIL Open Font License 1.1で配布しており、学校の教材作成や商用にも利用できます。[著作権表示とライセンス全文](licenses)
