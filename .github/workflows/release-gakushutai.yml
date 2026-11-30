@@ -1,0 +1,46 @@
+name: Publish ロイロ学習体
+
+on:
+  push:
+    tags:
+      - 'gakushutai-v*'
+
+permissions:
+  contents: read
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    concurrency:
+      group: release-${{ github.ref_name }}
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - name: Verify files and publish the tagged release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.ref_name }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          [[ "$TAG" =~ ^gakushutai-v([0-9]+\.[0-9]+\.[0-9]+)$ ]]
+          version="${BASH_REMATCH[1]}"
+          cd "fonts/gakushutai/$version"
+          zip="LoiLoGakushutai-$version.zip"
+          pdf="LoiLoGakushutai-$version-Specimen.pdf"
+          sha256sum --check --strict SHA256SUMS.txt
+          unzip -tq "$zip"
+          if draft=$(gh release view "$TAG" --json isDraft --jq '.isDraft' --repo "$GITHUB_REPOSITORY"); then
+            if [[ "$draft" == false ]]; then
+              exit 0
+            fi
+          else
+            gh release create "$TAG" --verify-tag --draft --repo "$GITHUB_REPOSITORY" \
+              --title "ロイロ学習体 $version" --notes-file release-notes.md
+          fi
+          gh release upload "$TAG" "$zip" "$pdf" SHA256SUMS.txt --clobber --repo "$GITHUB_REPOSITORY"
+          gh release edit "$TAG" --draft=false --repo "$GITHUB_REPOSITORY"
