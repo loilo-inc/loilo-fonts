@@ -6,9 +6,9 @@
 
 日本語・アルファベット・数字を一緒に組むための書体です。標準（Regular）と太字（Bold）が使えます。
 
-[![ロイロ学習体の標準と太字で組んだ「春の教室で、学びがはじまる。」と、かな・英数字の見本](fonts/gakushutai/0.1.0/LoiLoGakushutai-0.1.0-Preview.png)](fonts/gakushutai/0.1.0/LoiLoGakushutai-0.1.0-Specimen.pdf)
+[![ロイロ学習体の標準と太字で組んだ「春の教室で、学びがはじまる。」と、かな・英数字の見本](fonts/gakushutai/0.1.1/LoiLoGakushutai-0.1.1-Preview.png)](fonts/gakushutai/0.1.1/LoiLoGakushutai-0.1.1-Specimen.pdf)
 
-**[ロイロ学習体 0.1.0 をダウンロード（ZIP）](https://github.com/loilo-inc/loilo-fonts/raw/refs/heads/main/fonts/gakushutai/0.1.0/LoiLoGakushutai-0.1.0.zip)**　[書体見本（PDF）](fonts/gakushutai/0.1.0/LoiLoGakushutai-0.1.0-Specimen.pdf)　[リリースページ](https://github.com/loilo-inc/loilo-fonts/releases/tag/gakushutai-v0.1.0)
+**[ロイロ学習体 0.1.1 をダウンロード（ZIP）](https://github.com/loilo-inc/loilo-fonts/raw/refs/heads/main/fonts/gakushutai/0.1.1/LoiLoGakushutai-0.1.1.zip)**　[書体見本（PDF）](fonts/gakushutai/0.1.1/LoiLoGakushutai-0.1.1-Specimen.pdf)　[リリースページ](https://github.com/loilo-inc/loilo-fonts/releases/tag/gakushutai-v0.1.1)
 
 ### インストール
 
