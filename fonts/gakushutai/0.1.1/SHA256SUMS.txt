@@ -1,2 +1,2 @@
-6350cb3a6287c3f7884f9f0f6bfd17d82dea90ccb71dc23fe1e87f83faf94cd1  LoiLoGakushutai-0.1.1.zip
-7f3a7c97c4a95a94f827a556b5dbb96962f35668bc1a05747462a0c37a76d12b  LoiLoGakushutai-0.1.1-Specimen.pdf
+3a3a2cd9d07a7123b8b62c5b444463fbd2daa3a4af23df997e9654f47ad6650e  LoiLoGakushutai-0.1.1.zip
+0bacab3091b182dea47ea7e9741fc95b5ca0995b8d5796be925cf334729e2ddb  LoiLoGakushutai-0.1.1-Specimen.pdf

@@ -1,7 +1,20 @@
-標準と太字で、横書きの全角「！」「？」が左に寄って見える問題を修正しました。Klee One SemiBoldに合わせ、記号の下の点が全角幅のほぼ中央に来るようにしました。
+**2026年12月1日更新（0.1.1 第2版）**　数字・割合・温度・単位記号を整えました。標準と太字の両方に反映しています。
 
-書体見本の「どうして！？すごい！本当に!?」で、全角と半角の使い分けを確認できます。末尾の「!?」は半角です。
+[フォントをダウンロード（ZIP）](https://github.com/loilo-inc/loilo-fonts/releases/download/gakushutai-v0.1.1/LoiLoGakushutai-0.1.1.zip) · [書体見本（PDF）](https://github.com/loilo-inc/loilo-fonts/releases/download/gakushutai-v0.1.1/LoiLoGakushutai-0.1.1-Specimen.pdf)
 
-「Assets」の **LoiLoGakushutai-0.1.1.zip** に標準と太字のTTFを同梱しています。0.1.0をお使いの方は、両方のフォントを更新してからWordなどのアプリを開き直してください。
+### 今回の変更
 
-大橋和楷書体とKlee Oneをもとに制作し、SIL Open Font License 1.1で配布しています。著作権表示とライセンス全文はZIPの `licenses` フォルダーに収録しています。
+- 数字の「1」の頭を少し高くし、書き出しを左に伸ばしました。
+- 「%」「％」「‰」の輪と斜線を描き直し、英数字と線の太さや端の形を揃えました。
+- 「℃」「℉」をこの書体の「°」と「C」「F」で組み直し、「℃」は丸をCに寄せました。
+- 「㎝」「㎏」など全角一字の単位・略号を整えました。「㎡」「㎠」「㎥」は右肩の数字を小さくしました。
+
+0.1.1初版では、横書きの全角「！」「？」を字幅の中央に寄せました。
+
+### インストール・更新
+
+ZIPを展開し、標準と太字のTTFを両方インストールしてください。すでに0.1.1をお使いの場合も、両方を更新してからWordなどのアプリを開き直してください。書体名は「ロイロ学習体」です。フォント情報の「Release 0.1.1 (build 2)」で今回の版を確認できます。
+
+大橋和楷書体とKlee Oneをもとに制作し、SIL Open Font License 1.1で配布しています。著作権表示とライセンス全文はZIP内の `licenses` に収録しています。
+
+[第2版の配布ファイル](https://github.com/loilo-inc/loilo-fonts/tree/gakushutai-v0.1.1-r2/fonts/gakushutai/0.1.1) · [0.1.1初版の配布ファイル](https://github.com/loilo-inc/loilo-fonts/tree/gakushutai-v0.1.1/fonts/gakushutai/0.1.1)
