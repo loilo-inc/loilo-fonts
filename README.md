@@ -18,9 +18,23 @@
 
 ### インストール
 
-1. ZIPを展開し、中にある2つのTTFファイルを選びます。
-2. Windowsでは右クリックして「インストール」を選びます。Macではファイルをダブルクリックし、Font Bookで「インストール」を選びます。
-3. Wordなどのアプリを開き直し、フォント一覧で「ロイロ学習体」を選びます。英語での表示名は「LoiLo Gakushutai」です。
+ZIPを展開すると、標準の `LoiLoGakushutai-Regular.ttf` と太字の `LoiLoGakushutai-Bold.ttf` が入っています。両方のファイルを使います。フォント一覧での表示名は「ロイロ学習体」（英語では「LoiLo Gakushutai」）です。
+
+#### Windows
+
+2つのTTFファイルを選び、右クリックして「インストール」を選びます。Wordなどのアプリを開き直し、フォント一覧から「ロイロ学習体」を選びます。
+
+#### Mac
+
+FinderでTTFファイルを1つずつダブルクリックし、Font Bookの画面で「インストール」をクリックします。両方を追加したら、PagesやWordなどのアプリを開き直し、フォント一覧から「ロイロ学習体」を選びます。[AppleのFont Bookガイド](https://support.apple.com/ja-jp/guide/font-book/fntbk1000/mac)
+
+#### iPhone・iPad（iOS・iPadOS）
+
+iFontなどのフォント管理アプリに2つのTTFファイルを読み込み、画面の案内に沿ってインストールします。追加した書体は、PagesやKeynoteなど、カスタムフォントに対応したアプリで選べます。[iFontの配布ページと説明](https://apps.apple.com/jp/app/ifont-find-install-any-font/id1173222289)
+
+#### Android
+
+TTFファイルの読み込みに対応したアプリに直接追加し、そのアプリ内で使います。たとえばCLIP STUDIO PAINTでは、スタジオモードで「テキスト」ツールを選び、フォント一覧の「ファイルからフォントを追加」から2つのTTFファイルを読み込みます。[CLIP STUDIO PAINTの手順](https://support.clip-studio.com/ja-jp/faq/articles/20210133)
 
 ### ライセンス
 
