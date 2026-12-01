@@ -1,3 +1,9 @@
+ロイロ学習体は、授業のプリントやスライドで日本語・英字・数字を一緒に使うために、AIを使って制作した学習用フォントです。
+
+漢字は主に「大橋和楷書体」の字形を受け継いでいます。大橋和楷書体は、Klee Oneの漢字を、日本の学習参考書で使われる手書きの字形に近づけた書体です。
+
+英字と数字は、Klee Oneの字形をもとにAIを使って描き直しました。「%」や「℃」などの記号も英数字に合わせて整えています。
+
 **2026年12月1日更新（0.1.1 第2版）**　数字・割合・温度・単位記号を整えました。標準と太字の両方に反映しています。
 
 [フォントをダウンロード（ZIP）](https://github.com/loilo-inc/loilo-fonts/releases/download/gakushutai-v0.1.1/LoiLoGakushutai-0.1.1.zip) · [書体見本（PDF）](https://github.com/loilo-inc/loilo-fonts/releases/download/gakushutai-v0.1.1/LoiLoGakushutai-0.1.1-Specimen.pdf)

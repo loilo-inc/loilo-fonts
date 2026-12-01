@@ -20,7 +20,7 @@ jobs:
           BUILD_TAG: ${{ github.ref_name }}
         run: |
           set -euo pipefail
-          [[ "$BUILD_TAG" =~ ^(gakushutai-v[0-9]+\.[0-9]+\.[0-9]+)(-r([1-9][0-9]*))?$ ]]
+          [[ "$BUILD_TAG" =~ ^(gakushutai-v[0-9]+\.[0-9]+\.[0-9]+)(-r([1-9][0-9]*)|-notes-[1-9][0-9]*)?$ ]]
           echo "release_tag=${BASH_REMATCH[1]}" >> "$GITHUB_OUTPUT"
           echo "revision=${BASH_REMATCH[3]:-}" >> "$GITHUB_OUTPUT"
 
@@ -47,6 +47,12 @@ jobs:
           version="${TAG#gakushutai-v}"
           directory="fonts/gakushutai/$version"
           cd "$directory"
+          if [[ "$GITHUB_REF_NAME" == "$TAG"-notes-* ]]; then
+            current=$(gh api "repos/$GITHUB_REPOSITORY/contents/$directory/release-notes.md" --jq '.sha')
+            [[ "$current" == "$(git hash-object release-notes.md)" ]]
+            gh release edit "$TAG" --notes-file release-notes.md --repo "$GITHUB_REPOSITORY"
+            exit 0
+          fi
           zip="LoiLoGakushutai-$version.zip"
           pdf="LoiLoGakushutai-$version-Specimen.pdf"
           sha256sum --check --strict SHA256SUMS.txt
