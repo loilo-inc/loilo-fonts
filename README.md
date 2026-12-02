@@ -12,9 +12,9 @@
 
 配布ZIPには標準（`LoiLoGakushutai-Regular.ttf`）と太字（`LoiLoGakushutai-Bold.ttf`）が入っています。アプリのフォント一覧では「ロイロ学習体」（英語では「LoiLo Gakushutai」）を選びます。
 
-[![ロイロ学習体の標準と太字で組んだ「地図を使い、町の歴史をたどる。」と、英数字・イオン式・不等号](fonts/gakushutai/0.1.2/LoiLoGakushutai-0.1.2-Preview.png)](fonts/gakushutai/0.1.2/LoiLoGakushutai-0.1.2-Specimen.pdf)
+[![ロイロ学習体の標準と太字で組んだ「地図を使い、町の歴史をたどる。」と、濁点を付けたひらがな・カタカナの母音、英数字](fonts/gakushutai/0.1.3/LoiLoGakushutai-0.1.3-Preview.png)](fonts/gakushutai/0.1.3/LoiLoGakushutai-0.1.3-Specimen.pdf)
 
-**[ロイロ学習体 0.1.2をダウンロード（ZIP）](https://github.com/loilo-inc/loilo-fonts/raw/refs/heads/main/fonts/gakushutai/0.1.2/LoiLoGakushutai-0.1.2.zip)**　[書体見本（PDF）](fonts/gakushutai/0.1.2/LoiLoGakushutai-0.1.2-Specimen.pdf)　[リリースページ](https://github.com/loilo-inc/loilo-fonts/releases/tag/gakushutai-v0.1.2)　[インストール方法](#インストール)
+**[ロイロ学習体 0.1.3をダウンロード（ZIP）](https://github.com/loilo-inc/loilo-fonts/raw/refs/heads/main/fonts/gakushutai/0.1.3/LoiLoGakushutai-0.1.3.zip)**　[書体見本（PDF）](fonts/gakushutai/0.1.3/LoiLoGakushutai-0.1.3-Specimen.pdf)　[リリースページ](https://github.com/loilo-inc/loilo-fonts/releases/tag/gakushutai-v0.1.3)　[インストール方法](#インストール)
 
 ### ライセンス
 
