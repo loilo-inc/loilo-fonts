@@ -1,0 +1,51 @@
+name: Publish LoiLo WritingPractice
+
+on:
+  push:
+    tags:
+      - 'writing-practice-v*'
+
+permissions:
+  contents: read
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    concurrency:
+      group: release-${{ github.ref_name }}
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - name: Verify and publish the distribution files
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.ref_name }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          [[ "$TAG" =~ ^writing-practice-v([0-9]+\.[0-9]+\.[0-9]+)$ ]]
+          version="${BASH_REMATCH[1]}"
+          cd "fonts/writing-practice/$version"
+
+          prefix="LoiLoWritingPractice-$version"
+          assets=("$prefix.zip" "$prefix-Specimen.pdf" "$prefix-Color.pdf"
+                  "$prefix-Practice.docx" "$prefix-Preview.png")
+          sha256sum -- "${assets[@]}" | diff -u SHA256SUMS.txt -
+          unzip -tq "$prefix.zip"
+
+          if draft=$(gh release view "$TAG" --repo "$GITHUB_REPOSITORY" --json isDraft --jq '.isDraft'); then
+            if [[ "$draft" == false ]]; then
+              exit 0
+            fi
+          else
+            gh release create "$TAG" --repo "$GITHUB_REPOSITORY" --verify-tag --draft --latest=false \
+              --title "LoiLo WritingPractice $version" --notes-file release-notes.md
+          fi
+          gh release upload "$TAG" --repo "$GITHUB_REPOSITORY" --clobber "${assets[@]}" SHA256SUMS.txt
+          gh release edit "$TAG" --repo "$GITHUB_REPOSITORY" --draft=false --latest=false \
+            --title "LoiLo WritingPractice $version" --notes-file release-notes.md
