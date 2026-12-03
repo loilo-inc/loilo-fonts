@@ -20,6 +20,20 @@
 
 ロイロ学習体は、大橋和楷書体とKlee Oneをもとに制作した派生書体です。SIL Open Font License 1.1で配布しており、学校の教材作成や商用にも利用できます。[著作権表示とライセンス全文](licenses)
 
+## LoiLo WritingPractice
+
+英語の手書きを練習するために、LoiLoがAIを用いて字形を独自に設計したフォントです。アルファベットの大文字・小文字、数字、英文で使う記号を収録しています。
+
+書き写しには実線、なぞり書きには点線、書き順の確認には1画ずつ色が変わる書体を使えます。それぞれに4線付きと4線なしがあり、標準と太字を選べます。4線の間隔は上から5：6：5です。
+
+[![4線上に大文字と小文字を並べた、AaからZzまでの書体見本](fonts/writing-practice/0.1.0/LoiLoWritingPractice-0.1.0-Preview.png)](fonts/writing-practice/0.1.0/LoiLoWritingPractice-0.1.0-Specimen.pdf)
+
+**[LoiLo WritingPractice 0.1.0 をダウンロード（ZIP）](https://github.com/loilo-inc/loilo-fonts/releases/download/writing-practice-v0.1.0/LoiLoWritingPractice-0.1.0.zip)**　[インストール方法](#インストール)　[リリースページ](https://github.com/loilo-inc/loilo-fonts/releases/tag/writing-practice-v0.1.0)
+
+[書体見本と練習プリント（PDF）](fonts/writing-practice/0.1.0/LoiLoWritingPractice-0.1.0-Specimen.pdf)　[色で見る書き順表（PDF）](fonts/writing-practice/0.1.0/LoiLoWritingPractice-0.1.0-Color.pdf)　[編集できる練習シート（Word）](fonts/writing-practice/0.1.0/LoiLoWritingPractice-0.1.0-Practice.docx)
+
+LoiLo WritingPracticeはSIL Open Font License 1.1で配布しています。学校の教材作成や商用に利用できます。[著作権表示とライセンス全文](licenses/WritingPractice-OFL.txt)
+
 ## インストール
 
 使いたい書体のZIPをダウンロードして展開します。端末に合わせて、同梱のTTFファイルを追加してください。

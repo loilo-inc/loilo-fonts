@@ -1,0 +1,5 @@
+cc71554f160bae14a4eeefc957b5b1216cc16b7d8f7cc2eb1dfb2bb1aa58814b  LoiLoWritingPractice-0.1.0.zip
+f95addfb4ffd65083935797395651d13f67937decfe8f05ebfcc61fa226bfcdc  LoiLoWritingPractice-0.1.0-Specimen.pdf
+1527b19dd2bbfe7d92aa3f7c7d1d1806e4ea60e66f03b4fcfc19991b3b37ca3c  LoiLoWritingPractice-0.1.0-Color.pdf
+87b1ffbd4a57ceef349b926b54246cf1b84e515b53094bb2c73c495eba345c12  LoiLoWritingPractice-0.1.0-Practice.docx
+39894015982f4ca9689f884d67b59f8f4d2e9e9ca7eb801dcbbe77a59ad21bb2  LoiLoWritingPractice-0.1.0-Preview.png
